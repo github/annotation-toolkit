@@ -18,5 +18,5 @@ GitHub employees can get accessibility support in multiple ways:
 - Ask Annotation Toolkit questions in **#annotation-toolkit**
 - Request an [Accessibility Design pairing session](https://gh.io/a11y-design-pairing) for complex interactions or unfamiliar patterns
 - Submit an [Accessibility Office Hours request](https://gh.io/a11y-oh-issue) for focused design and implementation feedback
-- Watch the [historical Design Checklist video series](https://gh.io/a11y-design-checkpoints)
+- Watch the [historical Design Checklist video series](https://microsoft.sharepoint.com/:l:/t/gh_directs-alliethu/JACCPPFCt72cTKSPg0pgcwQlAZN_J-s_bbh3tDL4xruiDr4?e=QhsEKR)
 - Read the [Accessibility Design guide](https://gh.io/accessibility-design)

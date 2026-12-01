@@ -6,7 +6,7 @@ Use it side by side as you develop products to make sure you’ve accounted for 
 
 **Further reading:**  
 - [What’s New in WCAG 2.2 - W3C](https://www.w3.org/WAI/standards-guidelines/wcag/new-in-22/)
-- [Video series: Design Checkpoints (Internal only) - Loom](https://gh.io/a11y-design-checkpoints)
+- [Video series: Design Checkpoints (Internal only)](https://microsoft.sharepoint.com/:l:/t/gh_directs-alliethu/JACCPPFCt72cTKSPg0pgcwQlAZN_J-s_bbh3tDL4xruiDr4?e=QhsEKR)
 
 ---
 
